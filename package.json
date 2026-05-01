@@ -1,0 +1,36 @@
+{
+  "name": "family-system",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint"
+  },
+  "dependencies": {
+    "@hookform/resolvers": "^5.2.2",
+    "@types/d3": "^7.4.3",
+    "@types/mongoose": "^5.11.96",
+    "d3": "^7.9.0",
+    "date-fns": "^4.1.0",
+    "lucide-react": "^1.14.0",
+    "mongoose": "^9.6.1",
+    "next": "16.2.4",
+    "react": "19.2.4",
+    "react-d3-tree": "^3.6.6",
+    "react-dom": "19.2.4",
+    "react-hook-form": "^7.74.0",
+    "zod": "^4.4.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.2.4",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  }
+}
